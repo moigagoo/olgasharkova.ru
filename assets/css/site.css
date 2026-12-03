@@ -1,0 +1,154 @@
+/* Site-specific additions to the Miniport template. */
+body {
+	color: #555;
+}
+
+main > article {
+	margin-bottom: 0;
+	scroll-margin-top: 4.5rem;
+}
+
+a:focus-visible,
+#nav a:focus-visible {
+	outline: 3px solid #c97738;
+	outline-offset: 4px;
+}
+
+.skip-link {
+	position: fixed;
+	top: -10rem;
+	left: 1rem;
+	z-index: 10002;
+	padding: 0.75rem 1rem;
+	background: #fff;
+	color: #282828;
+}
+
+.skip-link:focus {
+	top: 0.5rem;
+}
+
+.monogram {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 100%;
+	max-width: 20rem;
+	aspect-ratio: 1;
+	margin: 0 auto;
+	border-radius: 50%;
+	background: #e8eee9;
+	color: #476254;
+	font-size: 4rem;
+	font-weight: 300;
+	letter-spacing: 0.06em;
+}
+
+#top header {
+	margin-bottom: 1.5em;
+}
+
+#top .eyebrow {
+	color: #476254;
+	font-size: 1em;
+	font-weight: 600;
+}
+
+#top p {
+	font-size: 1.15em;
+}
+
+#top h1 {
+	line-height: 1.2;
+}
+
+.card-grid > div {
+	display: flex;
+}
+
+.card-grid .box {
+	width: 100%;
+	margin-bottom: 0;
+	text-align: left;
+}
+
+.card-grid h3 {
+	font-size: 1.3em;
+	line-height: 1.4;
+}
+
+.card-grid p:last-child {
+	margin-bottom: 0;
+}
+
+#contact {
+	padding-bottom: 9em;
+}
+
+#contact p {
+	color: #ddd;
+}
+
+.contact-pending {
+	padding: 1.5em;
+	border: 1px solid #777;
+	border-radius: 8px;
+}
+
+#contact .contact-note,
+#copyright,
+#copyright a {
+	color: #bbb;
+}
+
+.contact-float {
+	position: fixed;
+	right: max(1.25rem, env(safe-area-inset-right));
+	bottom: calc(1.25rem + env(safe-area-inset-bottom));
+	z-index: 10001;
+	padding: 0.9em 1.4em;
+	font-size: 1rem;
+	box-shadow: 0 4px 18px rgba(0, 0, 0, 0.25);
+}
+
+.contact-float:active {
+	top: auto;
+}
+
+@media screen and (max-width: 736px) {
+	#nav ul {
+		display: flex;
+		justify-content: center;
+		width: 100%;
+	}
+
+	#nav a {
+		padding: 0 0.5em;
+		font-size: 0.8rem;
+		white-space: nowrap;
+	}
+
+	.monogram {
+		max-width: 12rem;
+		font-size: 3rem;
+	}
+
+	#top h1 {
+		font-size: 2.25em;
+	}
+
+	.card-grid > div {
+		display: block;
+	}
+
+	.contact-float {
+		font-size: 0.9rem;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	*, *::before, *::after {
+		animation: none !important;
+		transition: none !important;
+	}
+}
