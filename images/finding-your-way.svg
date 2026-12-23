@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="500" viewBox="0 0 600 500" fill="none">
+  <title>Свой путь среди переплетений</title>
+  <desc>Три широкие разноцветные линии петляют и пересекаются. У каждой своё направление; единственного правильного маршрута нет.</desc>
+  <style>
+    .guide { stroke: #d7bec1; }
+    .dot { fill: #b49baf; }
+    @media (prefers-color-scheme: dark) {
+      .guide { stroke: #664959; }
+      .dot { fill: #99798e; }
+    }
+  </style>
+  <circle cx="300" cy="250" r="190" class="guide" stroke-width="2" stroke-dasharray="5 12"/>
+  <g class="dot">
+    <circle cx="84" cy="174" r="4"/><circle cx="478" cy="376" r="4"/>
+    <circle cx="399" cy="54" r="4"/><circle cx="139" cy="409" r="4"/>
+  </g>
+  <!-- Dark edges and flat colour make the paths feel like cut-paper ribbons. -->
+  <g stroke="#292330" stroke-width="27" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 342c75 14 53-148 138-158 86-11 149 143 84 164-79 26-115-164-13-205 72-29 142 30 180 5"/>
+    <path d="M131 115c-5 80 197 38 257 104 63 71-104 155-146 99-34-47 61-104 100-53 40 52 4 131 89 139"/>
+    <path d="M86 246c58-46 95 17 158 24 68 9 153-105 191-61 47 53-39 99-28 139"/>
+  </g>
+  <g stroke-width="20" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M94 342c75 14 53-148 138-158 86-11 149 143 84 164-79 26-115-164-13-205 72-29 142 30 180 5" stroke="#8862d9"/>
+    <path d="M131 115c-5 80 197 38 257 104 63 71-104 155-146 99-34-47 61-104 100-53 40 52 4 131 89 139" stroke="#f4c7a6"/>
+    <path d="M86 246c58-46 95 17 158 24 68 9 153-105 191-61 47 53-39 99-28 139" stroke="#ddf88b"/>
+  </g>
+  <g stroke="#292330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="m475 127 21 14-14 23" fill="#8862d9"/>
+    <path d="m420 384 20 21-24 15" fill="#f4c7a6"/>
+    <circle cx="131" cy="115" r="13" fill="#f7f5ed"/>
+    <circle cx="94" cy="342" r="13" fill="#f7f5ed"/>
+    <path d="m395 337 13 20 14-17" fill="#ddf88b"/>
+    <path d="m494 271 9-13m4 26 15 1m-28 11 7 11" stroke="#8862d9" stroke-width="3"/>
+    <path d="m208 81-3-15m-12 22-13-5" stroke="#8862d9" stroke-width="3"/>
+  </g>
+</svg>

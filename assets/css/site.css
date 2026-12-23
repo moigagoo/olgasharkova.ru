@@ -13,11 +13,7 @@
 	--photo-ink: #49397a;
 	--portrait-bg: #ddf88b;
 	--portrait-ink: #3c4926;
-	--work-photo-bg: #d9ceee;
-	--city-photo-bg: #efd1bb;
-	--city-photo-ink: #73422e;
 	--highlight-card: #ddf88b;
-	--contact-photo-bg: #7455d7;
 	--gutter: clamp(1.25rem, 5vw, 6rem);
 }
 
@@ -34,11 +30,7 @@
 		--photo-ink: #ded0ff;
 		--portrait-bg: #303b24;
 		--portrait-ink: #ddf88b;
-		--work-photo-bg: #372c4e;
-		--city-photo-bg: #422e26;
-		--city-photo-ink: #f4cfb5;
 		--highlight-card: #303b24;
-		--contact-photo-bg: #50388f;
 	}
 }
 
@@ -119,7 +111,7 @@ p + p { margin-top: 1.1rem; }
 .button:hover { background: #47269e; transform: translateY(-2px); }
 .button:active { transform: translateY(1px); }
 
-/* The image spaces deliberately remain visibly labelled until photos arrive. */
+/* The portrait stays labelled until Olga's own photograph arrives. */
 .photo-placeholder {
 	position: relative;
 	isolation: isolate;
@@ -152,8 +144,8 @@ p + p { margin-top: 1.1rem; }
 .photo-placeholder strong { margin-block: 1rem; font-size: clamp(1.5rem, 2.4vw, 2.3rem); font-weight: 500; line-height: 1.15; letter-spacing: -0.04em; }
 .photo-placeholder figcaption > span:last-child { font-size: 0.85rem; line-height: 1.5; }
 .photo-placeholder--portrait { aspect-ratio: 4 / 5; border-radius: 48% 48% 1rem 1rem; }
-.photo-placeholder--wide { aspect-ratio: 5 / 2; border-radius: 1.5rem; }
-.photo-placeholder--contact { aspect-ratio: 2 / 1; border-radius: 1.5rem; }
+.illustration { min-width: 0; }
+.illustration img { display: block; width: 100%; height: auto; }
 
 /* Intro: large editorial headline, with the portrait to the right. */
 #top { padding-top: clamp(8rem, 13vw, 12rem); }
@@ -171,7 +163,7 @@ p + p { margin-top: 1.1rem; }
 #services { background: var(--services-bg); }
 #services > .container { display: flex; flex-direction: column; }
 #services header { order: -2; }
-#services .photo-placeholder { order: -1; margin-bottom: 2rem; min-height: 16rem; max-height: 25rem; background: var(--work-photo-bg); }
+#services .illustration { order: -1; width: 100%; max-width: 65rem; margin: -1rem auto 2rem; }
 .card-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; counter-reset: cards; }
 .card-grid > div { min-width: 0; counter-increment: cards; }
 .box { height: 100%; padding: clamp(1.5rem, 2.6vw, 2.5rem); border-radius: 1.25rem; }
@@ -186,7 +178,7 @@ p + p { margin-top: 1.1rem; }
 /* Examples: a spacious two-column journal rather than portfolio tiles. */
 #portfolio > .container { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem 4rem; align-items: center; }
 #portfolio header { grid-column: 1; grid-row: 1; margin: 0; }
-#portfolio .photo-placeholder { grid-column: 2; grid-row: 1; aspect-ratio: 6 / 5; background: var(--city-photo-bg); color: var(--city-photo-ink); }
+#portfolio .illustration { grid-column: 2; grid-row: 1; }
 #portfolio .card-grid { grid-column: 1 / -1; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 3rem; }
 #portfolio .box { padding: 2.5rem 0; border-top: 1px solid var(--line); border-radius: 0; }
 #portfolio .box h3 { max-width: 29rem; font-size: clamp(1.5rem, 2.3vw, 2rem); }
@@ -201,7 +193,7 @@ p + p { margin-top: 1.1rem; }
 #contact h2 { font-size: clamp(2.6rem, 4.5vw, 4.8rem); }
 #contact h2 em { color: var(--lime); }
 #contact .eyebrow { color: var(--lime); }
-#contact .photo-placeholder { grid-column: 2; grid-row: 1 / span 3; align-self: stretch; min-height: 26rem; aspect-ratio: auto; background: var(--contact-photo-bg); color: #fff; border-radius: 10rem 10rem 1rem 1rem; }
+#contact .illustration { grid-column: 2; grid-row: 1 / span 3; width: 100%; max-width: 30rem; align-self: center; justify-self: center; }
 #contact > .container > p { grid-column: 1; margin: 0; }
 .contact-actions { grid-column: 1; }
 .telegram-link { background: var(--lime); color: #25232b; }
@@ -232,7 +224,6 @@ p + p { margin-top: 1.1rem; }
 	h1 { font-size: clamp(2.8rem, 5.5vw, 4rem); }
 	.card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	#portfolio > .container, #contact > .container { column-gap: 2rem; }
-	#contact .photo-placeholder { min-height: 23rem; }
 }
 
 @media (max-width: 700px) {
@@ -247,17 +238,16 @@ p + p { margin-top: 1.1rem; }
 	h1 { font-size: clamp(2.8rem, 9.5vw, 4.2rem); }
 	#top .photo-placeholder { width: 85%; max-width: 25rem; margin-inline: auto; min-height: 22rem; aspect-ratio: 4 / 5; }
 	.photo-placeholder { padding: 2.5rem 1.5rem; min-height: 16rem; }
-	.photo-placeholder--wide { aspect-ratio: 4 / 3; }
-	#services .photo-placeholder { max-height: none; }
 	.card-grid { gap: 0.75rem; }
 	.box { padding: 1.5rem; }
 	#services .box::before { margin-bottom: 1.5rem; }
 	#portfolio > .container, #contact > .container { display: flex; flex-direction: column; gap: 2rem; }
 	#portfolio header, #contact header { order: -2; }
-	#portfolio .photo-placeholder, #contact .photo-placeholder { order: -1; width: 100%; aspect-ratio: 4 / 3; min-height: 18rem; }
+	#portfolio .illustration, #contact .illustration { order: -1; width: 100%; max-width: 28rem; align-self: center; }
+	#contact .illustration { max-width: 22rem; }
+	#services .illustration { width: calc(100% + 1.5rem); margin: -1rem -0.75rem 1.5rem; }
 	#portfolio .card-grid { grid-template-columns: 1fr; gap: 0; }
 	#portfolio .box { padding-block: 2rem; }
-	#contact .photo-placeholder { border-radius: 1.5rem; }
 	#contact footer { width: 100%; }
 	.contact-float { right: max(1rem, env(safe-area-inset-right)); bottom: calc(1rem + env(safe-area-inset-bottom)); padding: 0.85rem 1.25rem; font-size: 0.8rem; }
 }

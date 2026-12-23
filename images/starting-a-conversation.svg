@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="460" viewBox="0 0 600 460" fill="none">
+  <title>Начало разговора</title>
+  <desc>Два немного неровных речевых облака обращены друг к другу. В одном запутанная линия, в другом — спокойная волна: место есть для обоих.</desc>
+  <style>
+    .halo { stroke: #bca9eb; }
+    @media (prefers-color-scheme: dark) { .halo { stroke: #8d73c7; } }
+  </style>
+  <ellipse cx="306" cy="233" rx="213" ry="162" class="halo" stroke-width="2" stroke-dasharray="5 12" transform="rotate(-12 306 233)"/>
+  <g stroke="#292330" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Different shapes make space for different kinds of expression. -->
+    <path d="M107 128c17-29 142-40 207-16 32 12 39 83 11 109-17 16-41 18-68 17l-39 39-2-41c-53 6-100-1-113-26-12-24-11-55 4-82Z" fill="#f7f5ed" transform="rotate(-7 212 181)"/>
+    <path d="M289 236c26-20 142-17 176 7 28 20 30 88 0 109-14 10-29 12-46 12l8 34-48-32c-39 2-82-2-96-23-15-23-17-87 6-107Z" fill="#ddf88b" transform="rotate(7 373 307)"/>
+    <path d="M144 177c19-25 43 23 62 8 26-21-19-52-30-25-12 30 47 49 62 19s-9-39-15-19c-6 21 29 38 55 16" stroke="#8862d9" stroke-width="6"/>
+    <path d="M321 296c18-22 33 23 53 5s30-7 47 0" stroke="#6240ce" stroke-width="6"/>
+    <path d="m389 152 6-20m9 31 19-4" stroke="#ddf88b"/>
+    <path d="m162 318-15 9m26-1-2 17" stroke="#ddf88b"/>
+    <circle cx="110" cy="278" r="5" fill="#f4c7a6" stroke="none"/>
+    <circle cx="470" cy="188" r="5" fill="#f4c7a6" stroke="none"/>
+  </g>
+</svg>
