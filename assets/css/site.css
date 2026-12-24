@@ -6,6 +6,7 @@
 	--muted: #5c6470;
 	--blue: #1668a8;
 	--lime: #ddf88b;
+	--button-soft: #cfdcc8;
 	--line: #d4dde4;
 	--solid-blue: #1668a8;
 	--services-bg: #e7f0f7;
@@ -163,8 +164,8 @@ p + p { margin-top: 1.1rem; }
 #contact .illustration { grid-column: 2; grid-row: 1 / span 3; width: 100%; max-width: 30rem; align-self: center; justify-self: center; }
 #contact > .container > p { grid-column: 1; margin: 0; }
 .contact-actions { grid-column: 1; }
-.telegram-link { background: var(--lime); color: #25232b; }
-.telegram-link:hover { background: #ceee71; }
+.telegram-link { background: var(--button-soft); color: #25232b; }
+.telegram-link:hover { background: #c2d2ba; }
 #contact .contact-note { max-width: 36rem; font-size: 0.8rem; color: #dcebf7; }
 #contact footer { grid-column: 1 / -1; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #7fb3d9; }
 #copyright { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0; padding: 0; list-style: none; font-size: 0.75rem; color: #dcebf7; }
@@ -175,11 +176,11 @@ p + p { margin-top: 1.1rem; }
 	z-index: 30;
 	gap: 1.25rem;
 	border-color: #25232b;
-	background: var(--lime);
+	background: var(--button-soft);
 	color: #25232b;
 	box-shadow: 0 4px 0 #25232b;
 }
-.contact-float:hover { background: #ceee71; }
+.contact-float:hover { background: #c2d2ba; }
 .contact-float:active { top: auto; box-shadow: 0 2px 0 #25232b; }
 
 @media (min-width: 1600px) {
