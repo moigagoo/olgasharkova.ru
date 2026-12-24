@@ -3,14 +3,14 @@
 	color-scheme: light dark;
 	--paper: #f7f5ed;
 	--ink: #25232b;
-	--muted: #625e6b;
-	--violet: #6240ce;
+	--muted: #5c6470;
+	--blue: #1668a8;
 	--lime: #ddf88b;
-	--line: #d9d4df;
-	--solid-violet: #6240ce;
-	--services-bg: #eee9f6;
-	--photo-bg: #e8e2f5;
-	--photo-ink: #49397a;
+	--line: #d4dde4;
+	--solid-blue: #1668a8;
+	--services-bg: #e7f0f7;
+	--photo-bg: #e2eef7;
+	--photo-ink: #2c5a7d;
 	--portrait-bg: #ddf88b;
 	--portrait-ink: #3c4926;
 	--highlight-card: #ddf88b;
@@ -19,15 +19,15 @@
 
 @media (prefers-color-scheme: dark) {
 	:root {
-		--paper: #1b1921;
-		--ink: #f3eff8;
-		--muted: #c1baca;
-		--violet: #c3adff;
-		--line: #494150;
-		--solid-violet: #422b80;
-		--services-bg: #24202f;
-		--photo-bg: #332b46;
-		--photo-ink: #ded0ff;
+		--paper: #191d24;
+		--ink: #f0f4f8;
+		--muted: #bcc6d0;
+		--blue: #9ed4f5;
+		--line: #414b55;
+		--solid-blue: #14405f;
+		--services-bg: #1e2833;
+		--photo-bg: #24333f;
+		--photo-ink: #cfe6f7;
 		--portrait-bg: #303b24;
 		--portrait-ink: #ddf88b;
 		--highlight-card: #303b24;
@@ -55,7 +55,7 @@ h1, h2 { font-weight: 600; letter-spacing: -0.065em; line-height: 1.04; }
 h1 { font-size: clamp(3rem, 5.2vw, 5.8rem); }
 h2 { font-size: clamp(2.6rem, 4.7vw, 5rem); }
 h3 { font-size: 1.45rem; line-height: 1.2; letter-spacing: -0.035em; }
-h1 em, h2 em { color: var(--violet); font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
+h1 em, h2 em { color: var(--blue); font-family: Georgia, 'Times New Roman', serif; font-weight: 400; }
 p + p { margin-top: 1.1rem; }
 .container { width: min(100% - var(--gutter) * 2, 1320px); margin-inline: auto; }
 .wrapper { padding-block: clamp(4rem, 8vw, 8rem); }
@@ -81,10 +81,10 @@ p + p { margin-top: 1.1rem; }
 	background: var(--paper);
 }
 .nav-brand { flex-shrink: 0; font-size: 2rem; font-weight: 800; line-height: 1; letter-spacing: -0.1em; text-decoration: none; }
-.nav-brand span { color: var(--violet); }
+.nav-brand span { color: var(--blue); }
 .nav-links { display: flex; align-items: center; gap: clamp(1rem, 3vw, 3rem); margin: 0; padding: 0; list-style: none; }
 .nav-links a { display: block; padding-block: 0.5rem; font-size: 0.85rem; font-weight: 600; text-decoration: none; }
-.nav-links a:hover { color: var(--violet); }
+.nav-links a:hover { color: var(--blue); }
 .nav-links li:last-child a { padding-inline: 1.25rem; border: 1px solid var(--ink); border-radius: 100px; }
 .skip-link { position: fixed; top: -10rem; left: 1rem; z-index: 40; padding: 0.75rem 1rem; background: var(--lime); color: #25232b; }
 .skip-link:focus { top: 0.5rem; }
@@ -98,7 +98,7 @@ p + p { margin-top: 1.1rem; }
 	padding: 1rem 1.6rem;
 	border: 1px solid transparent;
 	border-radius: 100px;
-	background: var(--solid-violet);
+	background: var(--solid-blue);
 	color: #fff;
 	font-size: 0.9rem;
 	font-weight: 600;
@@ -108,7 +108,7 @@ p + p { margin-top: 1.1rem; }
 	transition: background-color 160ms ease, transform 160ms ease;
 }
 .button span { font-size: 1.4em; line-height: 1; }
-.button:hover { background: #47269e; transform: translateY(-2px); }
+.button:hover { background: #0f5286; transform: translateY(-2px); }
 .button:active { transform: translateY(1px); }
 
 /* The portrait stays labelled until Olga's own photograph arrives. */
@@ -153,7 +153,7 @@ p + p { margin-top: 1.1rem; }
 #top .row > :first-child { grid-column: 2; grid-row: 1; }
 #top .row > :last-child { grid-column: 1; grid-row: 1; min-width: 0; }
 #top header { margin-bottom: 1.75rem; }
-#top .eyebrow { max-width: 30rem; color: var(--violet); }
+#top .eyebrow { max-width: 30rem; color: var(--blue); }
 #top p:not(.eyebrow) { max-width: 37rem; color: var(--muted); }
 #top p.intro-lead { color: var(--ink); font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.45; }
 #top .button { margin-top: 2rem; }
@@ -169,9 +169,9 @@ p + p { margin-top: 1.1rem; }
 .box { height: 100%; padding: clamp(1.5rem, 2.6vw, 2.5rem); border-radius: 1.25rem; }
 .box p { margin-top: 1.2rem; font-size: 0.95rem; }
 #services .box { background: var(--paper); }
-#services .box::before { content: '0' counter(cards); display: block; margin-bottom: 2.5rem; color: var(--violet); font-size: 0.8rem; font-weight: 600; }
+#services .box::before { content: '0' counter(cards); display: block; margin-bottom: 2.5rem; color: var(--blue); font-size: 0.8rem; font-weight: 600; }
 #services .card-grid > div:nth-child(2) .box { background: var(--highlight-card); }
-#services .card-grid > div:nth-child(6) .box { background: var(--solid-violet); color: #fff; }
+#services .card-grid > div:nth-child(6) .box { background: var(--solid-blue); color: #fff; }
 #services .card-grid > div:nth-child(6) .box::before { color: var(--lime); }
 #services .box p { line-height: 1.7; }
 
@@ -187,7 +187,7 @@ p + p { margin-top: 1.1rem; }
 #portfolio footer { grid-column: 1 / -1; margin: 0; }
 
 /* Contact: a strong colour shift and a human-scale first step. */
-#contact { padding-bottom: 8rem; background: var(--solid-violet); color: #fff; }
+#contact { padding-bottom: 8rem; background: var(--solid-blue); color: #fff; }
 #contact > .container { display: grid; grid-template-columns: 1.15fr 1fr; gap: 2rem 4rem; align-items: start; }
 #contact header { grid-column: 1; grid-row: 1; margin: 0; }
 #contact h2 { font-size: clamp(2.6rem, 4.5vw, 4.8rem); }
@@ -198,9 +198,9 @@ p + p { margin-top: 1.1rem; }
 .contact-actions { grid-column: 1; }
 .telegram-link { background: var(--lime); color: #25232b; }
 .telegram-link:hover { background: #ceee71; }
-#contact .contact-note { max-width: 36rem; font-size: 0.8rem; color: #e7dffb; }
-#contact footer { grid-column: 1 / -1; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #987ce1; }
-#copyright { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0; padding: 0; list-style: none; font-size: 0.75rem; color: #e7dffb; }
+#contact .contact-note { max-width: 36rem; font-size: 0.8rem; color: #dcebf7; }
+#contact footer { grid-column: 1 / -1; margin-top: 2rem; padding-top: 1.5rem; border-top: 1px solid #7fb3d9; }
+#copyright { display: flex; flex-wrap: wrap; gap: 0.5rem 2rem; margin: 0; padding: 0; list-style: none; font-size: 0.75rem; color: #dcebf7; }
 .contact-float {
 	position: fixed;
 	right: max(1.25rem, env(safe-area-inset-right));
@@ -244,7 +244,10 @@ p + p { margin-top: 1.1rem; }
 	#portfolio > .container, #contact > .container { display: flex; flex-direction: column; gap: 2rem; }
 	#portfolio header, #contact header { order: -2; }
 	#portfolio .illustration, #contact .illustration { order: -1; width: 100%; max-width: 28rem; align-self: center; }
-	#contact .illustration { max-width: 22rem; }
+	#contact .illustration { max-width: 22rem; order: 0; }
+	#contact .contact-actions { order: -1; }
+	#contact > .container > p { order: 0; }
+	#contact footer { order: 1; }
 	#services .illustration { width: calc(100% + 1.5rem); margin: -1rem -0.75rem 1.5rem; }
 	#portfolio .card-grid { grid-template-columns: 1fr; gap: 0; }
 	#portfolio .box { padding-block: 2rem; }
